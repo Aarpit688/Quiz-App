@@ -1,1 +1,11 @@
-# This is a quiz app, in which you have to answer questions to get a score.
+# Quiz App
+
+A multiple choice quiz built with HTML, CSS and JavaScript. Answer each question, get instant feedback on your choice and see your score at the end.
+
+## Tech stack
+
+HTML, CSS, JavaScript. No libraries or build step.
+
+## Running it
+
+Open `index.html` in your browser.
